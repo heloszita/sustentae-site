@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projeto Sustentae</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Barra de Navegação Fixa -->
+  <nav>
+    <img src="logo.png" alt="Logotipo" class="logo">
+    
+    <!-- Menu Hamburguer -->
+    <div class="menu-toggle" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    
+    <ul class="nav-menu" id="navMenu">
+      <li><a onclick="scrollToSection('descricao')">Sobre o Projeto</a></li>
+      <li><a onclick="scrollToSection('expansao')">Expansão</a></li>
+      <li><a onclick="scrollToSection('equipe')">Equipe</a></li>
+    </ul>
+  </nav>
+
+  <!-- Conteúdo Principal -->
+  <main>
+    <!-- Link Destacado -->
+    <div class="acesso">
+      <img src="logo.png" alt="Logotipo" class="logo-acesso">
+      <a href="https://seudominio.com" target="_blank" class="acesso-button">Acessar App</a>
+    </div>
+
+    <section id="descricao">
+      <h2>Sobre o Projeto</h2>
+      <p>
+        O Sustentae foi projetado para ir além da proposta convencional de uma
+        plataforma digital. Sua principal função é motivar a adoção de hábitos
+        sustentáveis no cotidiano das pessoas por meio de práticas gamificadas que
+        transformam pequenas ações em resultados visíveis, tanto no ambiente digital
+        quanto no mundo real. 
+      </p>
+      <p>
+        Para cumprir esse objetivo, o aplicativo é separado em
+        diferentes áreas que se complementam e mantêm o usuário engajado, tendo
+        como figura principal, um pet que evolui conforme o engajamento do usuário,
+        funcionando como um reflexo do seu comprometimento com a sustentabilidade
+        e oferecendo recompensas reais, algo que diferencia o Sustentae de outros
+        aplicativos do gênero.
+      </p>
+      <p>
+        Nossa missão vai além do plantio de árvores: buscamos transformar a consciência coletiva
+        sobre a importância da biodiversidade urbana, promovendo o equilíbrio entre desenvolvimento
+        urbano e preservação ambiental. Acreditamos que pequenas ações, quando multiplicadas por
+        milhares de pessoas, podem gerar mudanças significativas para o planeta.
+      </p>
+    </section>
+
+    <section id="expansao">
+      <h2>Expansão</h2>
+      <p>
+        O projeto apresenta potencial de expansão futura, incluindo novas
+        funcionalidades como minijogos educativos, integração de inteligência artificial
+        para validação automática de missões e a criação de uma comunidade on-line
+        para troca de experiências entre os usuários. A médio e longo prazo, o Sustentae
+        poderá também atuar como fonte de dados sobre hábitos sustentáveis da
+        população, de forma anônima e segura. Esses dados poderão apoiar pesquisas
+        acadêmicas e contribuir para criação de políticas públicas ambientais, criando
+        uma conexão entre a conscientização individual, a inovação tecnológica e a
+        transformação social em larga escala.
+      </p>
+    </section>
+
+    <section id="equipe">
+      <h2>Membros da Equipe</h2>
+      <div class="team">
+        <h3>
+          Alysson Serafim Brito — Programação <br>
+          Eduarda Oliveira de Carvalho — <br>
+          Heloísa Esteves Nogueira — Design<br>
+          João Levi Barbosa —<br>
+          João Luiz Glioche — Orientador
+        </h3>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer>
+    © 2025 Equipe InovaTech — Todos os direitos reservados.
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      const navMenu = document.getElementById('navMenu');
+      navMenu.classList.toggle('active');
+    }
+
+    function scrollToSection(id) {
+      document.getElementById(id).scrollIntoView({behavior: 'smooth'});
+      // Fecha o menu mobile após clicar
+      const navMenu = document.getElementById('navMenu');
+      navMenu.classList.remove('active');
+    }
+  </script>
+
+</body>
+</html>
